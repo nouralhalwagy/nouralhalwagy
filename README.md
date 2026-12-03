@@ -3,7 +3,7 @@
 <img align="right" alt="Animated terminal: human.fix() raises an error because humans can't be fixed, then model.fit() lowers the loss. But models can." width="400" src="terminal.svg" />
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nouralhalwagy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
-- Know about my experience [Here](https://github.com/nouralhalwagy/nouralhalwagy/blob/main/resume.pdf)
+- Know about my experience [Here](https://github.com/nouralhalwagy/nouralhalwagy/blob/main/NourAlhalwagyResume.pdf)
 
 - Ask me about **Data Science and Machine Learning**
 
